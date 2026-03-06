@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 :root {
-	--accent-color-rgb: 15, 23, 42;
+	--accent-color-rgb: 79, 70, 229;
 }
 
 body {
@@ -241,7 +241,7 @@ body.loaded {
 }
 
 .mobile-nav-btn.active {
-	@apply bg-slate-900 text-white;
+	@apply bg-accent text-white;
 }
 
 .mobile-nav-btn.active .mobile-nav-label {
